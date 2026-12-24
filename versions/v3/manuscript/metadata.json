@@ -1,0 +1,23 @@
+{
+  "id": "chafai-dadoun-youssef-sample-covariance-log-energy",
+  "revision": 3,
+  "problem_ids": [
+    "op-cdy2212q13"
+  ],
+  "topic": "Negative answer to the square sample-covariance logarithmic-energy monotonicity question",
+  "title": "A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Extending Assiotis’s clustering argument (2026, Theorem 1.2) to Gram spectra, we answer Chafaï, Dadoun and Youssef’s Question 1.3 (page 4, arXiv:2212.06090v2) negatively by constructing smooth entry laws for which sample-covariance logarithmic energy increases. For independent circular Gaussian smoothing of any finitely supported, centered, unit-variance complex entry law, the coefficient of the logarithmic divergence is the sum of the squared masses of the unperturbed mean spectrum, counting the squared mass at zero twice. For standardized Bernoulli entries of parameter p, the difference of these coefficients in dimensions n+1 and n is 4(1−n²p)/n² + O(n⁻³) when n²p stays bounded. A single smooth law can give strict increases from dimension two through any prescribed finite dimension.",
+  "summary": "For finitely supported, centered, unit-variance complex entries smoothed by independent circular Gaussian noise, the logarithmic coefficient is the sum of squared masses of the unperturbed mean spectrum, counting the squared mass at zero twice. For standardized Bernoulli entries with the same p=c/n² in both dimensions, the energy increases from n to n+1 for fixed 0<c<1 and decreases for fixed c>1, first taking n sufficiently large and then the noise sufficiently small.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceLogEnergyRefutation.lean"
+}

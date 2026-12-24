@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-24"
+version: "3"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/chafai-dadoun-youssef-sample-covariance-log-energy?version=3"
+license: "CC-BY-4.0"

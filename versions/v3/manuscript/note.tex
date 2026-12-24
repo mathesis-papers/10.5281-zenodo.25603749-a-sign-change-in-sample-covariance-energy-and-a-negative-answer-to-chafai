@@ -1,0 +1,465 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={A sign change in sample-covariance energy and a negative answer to Chafai, Dadoun and Youssef's monotonicity question},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Logarithmic energy; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\E}{\mathbb E}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\calE}{\mathcal E}
+
+\title{A sign change in sample-covariance energy and a negative answer to Chafa\"i, Dadoun and Youssef's monotonicity question}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending Assiotis's clustering argument \cite[2026, Theorem~1.2]{Assiotis}
+to Gram spectra, we answer Chafa\"i, Dadoun and Youssef's Question~1.3
+\cite[p.~4, arXiv:2212.06090v2]{CDY} negatively by constructing smooth
+entry laws for which sample-covariance logarithmic energy increases.
+For independent circular Gaussian smoothing of any finitely supported, centered, unit-variance complex entry law, the coefficient
+of the logarithmic divergence is the sum of the squared masses of the
+unperturbed mean spectrum, counting the squared mass at zero twice.
+For standardized Bernoulli entries of parameter $p$, the difference of these
+coefficients in dimensions $n+1$ and $n$ is
+$4(1-n^2p)/n^2+O(n^{-3})$ when $n^2p$ stays bounded.
+A single smooth law can give strict increases from dimension two through any
+prescribed finite dimension.
+\end{abstract}
+
+\section{The sample-covariance question}
+
+For a probability measure $\rho$ on $[0,\infty)$ with finite second moment,
+write
+\[
+ \calE^{(1)}(\rho)=\iint\log\frac1{|x-y|}\,\rho(dx)\rho(dy)+\int x\,\rho(dx).
+\]
+Let $\mu_H$ assign mass $1/n$ to each eigenvalue of an $n\times n$
+Hermitian matrix $H$, with multiplicity. Write $\mu_{\rm MP}$ for the
+square Marchenko--Pastur law, with density
+$\sqrt{4-x}/(2\pi\sqrt{x})$ on $(0,4)$.
+Chafa\"i, Dadoun and Youssef \cite[Question~1.3, p.~4]{CDY} pose the following
+question.
+\begin{quote}
+Let $X_n:=(\xi_{ij})_{1\le i,j\le n}$ be an $n\times n$ random matrix whose
+entries are i.i.d.\ centered complex random variables of unit variance,
+and let $\mu_n:=\mu_{\frac1n X_n X_n^*}$ be the corresponding spectral
+distribution. Is it true that
+$\calE^{(1)}(\E\mu_n)\searrow\calE^{(1)}(\mu_{\rm MP})$?
+\end{quote}
+The answer is negative. A smooth entry law gives a strict increase
+from dimension two to three, even with finite energies in every dimension.
+For standard complex Gaussian entries, strict decrease holds by
+\cite[Theorem~1.3, p.~4]{CDY}.
+
+Assiotis \cite[Theorem~1.2, (4), pp.~3--4 and \S4]{Assiotis} concentrates
+a two-point distribution at one value and adds a small Gaussian noise.
+Assiotis's counterexample in Theorem~1.2 concerns ordinary eigenvalues of non-Hermitian matrices.
+We use Assiotis's law at $p=1/256$. For Gram matrices the singular values near
+zero are squared, so that a cluster there contributes twice as much
+logarithmic energy as a positive cluster of equal mass. Accounting for
+all clusters lets us locate a change of sign as the rare entries become
+more frequent.
+
+\section{The coefficient and the change of sign}
+
+Let $B$ be a finitely supported complex random variable with
+$\E B=0$ and $\E|B|^2=1$. Independently let $G$ have density
+$\pi^{-1}e^{-|z|^2}$ on $\C$. For $\varepsilon\ge0$ put
+\[
+ Y_\varepsilon=(B+\varepsilon G)/\sqrt{1+\varepsilon^2},
+ \quad \rho_n(\varepsilon)=\E\mu_{X_nX_n^*/n},
+ \quad F_n(\varepsilon)=\calE^{(1)}(\rho_n(\varepsilon)),
+\]
+where $X_n$ has independent entries with law $Y_\varepsilon$.
+For a finitely supported probability measure $\nu$ on $[0,\infty)$ define
+\[
+ D(\nu)=2\nu(\{0\})^2+\sum_{x>0}\nu(\{x\})^2,
+ \qquad L_n=D(\rho_n(0)).
+\]
+Only atoms contribute to the sum. Our Bernoulli example uses
+\begin{equation}\label{eq:law}
+ B_p=\frac{\xi-p}{\sqrt{p(1-p)}},\qquad
+ \Pr(\xi=1)=p,\quad\Pr(\xi=0)=1-p,\quad 0<p<1 .
+\end{equation}
+We write $F_n(p,\varepsilon)$ and $L_n(p)$ for this choice.
+
+\begin{theorem}\label{thm:main}
+Let $B$ have finite support in $\C$, mean zero and second absolute moment
+one. Let $F_n(\varepsilon)$ be the logarithmic energy plus first moment of
+the mean spectrum of $X_nX_n^*/n$ for an $n\times n$ matrix of i.i.d.\
+copies of $(B+\varepsilon G)/\sqrt{1+\varepsilon^2}$, where $G$ is an
+independent standard circular complex Gaussian. For $n\ge1$ and
+$\varepsilon>0$ this energy is finite and
+\begin{equation}\label{eq:asymptotic}
+ F_n(\varepsilon)= L_n\log(1/\varepsilon)+O_{n,B}(1)
+ \qquad(\varepsilon\downarrow0),
+\end{equation}
+where $L_n$ is the sum of squared atom masses of the mean spectrum at
+$\varepsilon=0$, counting the squared mass at zero twice.
+
+For $B=(\xi-p)/\sqrt{p(1-p)}$ with $\xi$ Bernoulli of parameter $0<p<1$,
+denote this coefficient by $L_n(p)$. For every fixed $M>0$, uniformly
+over $0<n^2p\le M$ as $n\to\infty$,
+\begin{equation}\label{eq:sparse}
+ n^2\bigl(L_{n+1}(p)-L_n(p)\bigr)=4(1-n^2p)+O_M(n^{-1}).
+\end{equation}
+\end{theorem}
+
+In particular, for $p=c/n^2$ with fixed $c>0$ and $c\ne1$, the energy
+increases if $c<1$ and decreases if $c>1$, for all sufficiently large
+$n$ and then all sufficiently small $\varepsilon>0$ depending on $n,c$.
+Both dimensions use the same $p$. At $c=1$ the leading term vanishes.
+
+\begin{corollary}\label{cor:two-three}
+For $0<p<1$, let $F_n(p,\varepsilon)$ be the log energy plus first
+moment of the mean spectrum of $X_nX_n^*/n$, where the $n\times n$
+matrix $X_n$ has i.i.d.\ entries
+$((\xi-p)/\sqrt{p(1-p)}+\varepsilon G)/\sqrt{1+\varepsilon^2}$
+with independent Bernoulli$(p)$ and standard circular Gaussian variables
+$\xi,G$. For $n\ge2$, if
+\begin{equation}\label{eq:threshold}
+ p<T_n:=\frac{4n^2-2n-3}{4n^2(n+1)^2(n^2+2n-1)},
+\end{equation}
+then $F_{n+1}(p,\varepsilon)>F_n(p,\varepsilon)$ for all sufficiently
+small $\varepsilon>0$. In particular, $p=1/256$ works for $n=2$.
+For every $N\ge3$ one pair $(p,\varepsilon)$ gives
+$F_2<F_3<\cdots<F_N$.
+\end{corollary}
+
+\section{Logarithms of Gaussian polynomials}
+
+The following elementary estimate justifies the logarithmic asymptotics
+without interchanging a singular limit with an integral.
+
+\begin{lemma}\label{lem:gaussian}
+Let $Z=(Z_1,\ldots,Z_m)$ have independent standard real Gaussian
+coordinates. Let $Q_t$ be complex polynomials in these coordinates, of
+degree at most $D$ in each coordinate, with coefficients continuous for
+$0\leq t\leq t_0$. If $Q_0$ is not the zero polynomial, then, for all
+sufficiently small positive $t$,
+\[
+ \E\bigl|\log|Q_t(Z)|\bigr|<\infty,
+ \qquad \E\log|Q_t(Z)|=O(1).
+\]
+Here $O(1)$ is bounded as $t\downarrow0$.
+\end{lemma}
+
+\begin{proof}
+For a standard real Gaussian $U$ and $z\in\C$, the density bound gives
+\[
+ \E\log^-|U-z|\leq
+ \frac1{\sqrt{2\pi}}\int_{-1}^1-\log|x|\,dx<1,
+\]
+where $\log^-r=\max\{-\log r,0\}$.
+If $r=|z|>2$, then on $|U|\leq r/2$ the positive part is at least
+$\log(r/2)$, and Chebyshev's inequality yields
+\[
+ \E\log|U-z|\geq(1-4/r^2)\log(r/2)-1
+ \geq\log(1+r)-4.
+\]
+For the last inequality use
+$4r^{-2}\log(r/2)\leq1$ and $(1+r)/(r/2)\leq3$.
+For $r\leq2$ the negative-part bound proves the same conclusion.
+The positive part is integrable by Gaussian moments.
+
+If $a_j$ is any nonzero coefficient of a nonzero one-variable polynomial
+$R$, factorization and the elementary coefficient bound
+$|a_j|\leq|a_d|\prod_{\ell=1}^d(1+|z_\ell|)$ give
+\begin{equation}\label{eq:coeff-bound}
+ \E\log|R(U)|\geq\log|a_j|-4d,
+\end{equation}
+where $a_d$ is the leading coefficient and $z_\ell$ are the complex roots.
+Applying \eqref{eq:coeff-bound} successively in the $m$ coordinates
+gives, for every nonzero coefficient $a_\alpha$ of a multivariate
+polynomial $Q$ of the stated degrees,
+\[
+ \E\log|Q(Z)|\geq\log|a_\alpha|-4mD.
+\]
+This induction also proves absolute logarithmic integrability: the
+positive part is bounded by $|Q(Z)|$, whose expectation is finite;
+Tonelli's theorem for the negative part and the conditional lower
+bound reduce its integrability to the selected coefficient polynomial
+in one fewer variable. A nonzero polynomial vanishes on a Gaussian
+null set, by the same induction using the finite root set in one variable.
+
+Select a coefficient of $Q_0$ that is nonzero. Its modulus stays bounded
+away from zero for small $t$, giving a uniform lower bound. All
+coefficients stay bounded, and Gaussian moments give a uniform bound
+on $\E|Q_t(Z)|$, hence a uniform upper bound on
+$\E\log|Q_t(Z)|$. These bounds prove the lemma.
+\end{proof}
+
+In particular, if $P(t,Z)=t^kQ_t(Z)$ is polynomial and $Q_0\ne0$, then
+\begin{equation}\label{eq:log-order}
+ \E\log|P(t,Z)|=k\log t+O(1)\qquad(t\downarrow0).
+\end{equation}
+
+\section{The determinant and its order}
+
+Fix two deterministic $n\times n$ complex matrices $A,C$, and let
+$G,K$ now denote independent matrices of standard complex Gaussian
+entries. Define
+\begin{equation}\label{eq:det}
+ P_{A,C}(t;G,K)=\det\!\left(
+ (A+tG)(A+tG)^*\otimes I_n
+ -I_n\otimes(C+tK)(C+tK)^*\right).
+\end{equation}
+The symbol $\otimes$ denotes the Kronecker product.
+Regard this expression as a polynomial in the real variable $t$, with
+coefficients that are polynomials in the real and imaginary noise
+coordinates. Let $k(A,C)$ be the smallest power of $t$ with a nonzero
+coefficient polynomial. Then
+\begin{equation}\label{eq:degree}
+ 0\leq k(A,C)\leq2n^2.
+\end{equation}
+Indeed, the determinant has degree at most $2n^2$, and its specialization
+$G=0$, $K=I_n$ has leading term $(-1)^{n^2}t^{2n^2}$.
+For every fixed $t>0$, it is also a nonzero polynomial in the noise:
+choose $G=-A/t$ and $K=(I_n-C)/t$. Its value is then $(-1)^{n^2}$.
+Thus its logarithm is integrable for Gaussian noise by the argument of
+Lemma~\ref{lem:gaussian}. Writing each complex Gaussian as
+$(U+iV)/\sqrt2$ and applying \eqref{eq:log-order} gives
+\begin{equation}\label{eq:conditional}
+ \E_{G,K}\log|P_{A,C}(t;G,K)|=k(A,C)\log t+O(1).
+\end{equation}
+
+Write $m_A(x)$ for the multiplicity of $x$ in $AA^*$. We claim that
+\begin{equation}\label{eq:order}
+ k(A,C)=2m_A(0)m_C(0)+\sum_{x>0}m_A(x)m_C(x).
+\end{equation}
+Indeed, the determinant is the product of all pairwise differences
+between the two Gram spectra. For fixed noise matrices the ordered
+singular values move by at most $|t|$ times the respective noise
+operator norms, by the min--max principle. After squaring, two values
+issuing from the same positive point differ by $O(t)$, and two issuing
+from zero differ by $O(t^2)$. This gives the lower bound for every
+noise pair, so every coefficient polynomial below that order vanishes
+identically.
+
+For equality write $A=U\Sigma V^*$ in singular value form and choose
+$G=UV^*$ and $K=0$. Each singular value $s$ on the left becomes $s+t$
+for $t>0$. Against a matched value on the right the difference of squares
+$(s+t)^2-s^2$ has order one if $s>0$ and two otherwise. All other
+factors have nonzero limits, proving \eqref{eq:order}.
+
+Now let $A,C$ have independent entries of law $B$, independently of
+one another and of $G,K$. Since $\E|Y_\varepsilon|^2=1$, the trace
+gives $\int x\,\rho_n(\varepsilon)(dx)=1$. The density of each smoothed
+entry is a positive finite mixture of Gaussian densities, and all
+moments exist. Independence represents $\rho_n(\varepsilon)^{\otimes 2}$
+by two spectra. Thus
+\begin{equation}\label{eq:energy}
+ F_n(\varepsilon)=1+\log n+\log(1+\varepsilon^2)
+ -\frac1{n^2}\E\log|P_{A,C}(\varepsilon;G,K)|.
+\end{equation}
+Indeed, each difference is divided by $n(1+\varepsilon^2)$. Before
+scaling, the positive logarithmic parts are integrable by
+$\log^+|x-y|\le x+y$ for $x,y\ge0$ and the trace bound. The sum of
+the negative parts is then integrable by absolute log integrability of
+the product. There are finitely many pairs of base matrices.
+By independence and $\E m_A(x)/n=\rho_n(0)(\{x/n\})$,
+\eqref{eq:order} gives $\E k(A,C)/n^2=L_n$.
+Averaging \eqref{eq:conditional} proves \eqref{eq:asymptotic}.
+
+\section{Sparse Bernoulli matrices}
+
+We prove \eqref{eq:sparse}. Throughout, $d=n$ or $n+1$, $n^2p\le M$,
+and constants in $O(\cdot)$ may depend on $M$. Write $H_d$ for a matrix
+of independent Bernoulli$(p)$ indicators and $J_d$ for the all-ones
+matrix. Put $W_d=H_d-pJ_d$, let $R_d$ be its rank, and put $r_d=\E R_d$.
+For an independent copy $W'_d$ let
+$S_d=\E\sum_{x>0}m_{W_d}(x)m_{W'_d}(x)$.
+A common nonzero scalar does not affect matching. Hence
+\begin{equation}\label{eq:split}
+ L_d(p)=2(1-r_d/d)^2+S_d/d^2.
+\end{equation}
+
+\paragraph{Mean rank.}
+Let $K_d$ count the ones of $H_d$. Its factorial moments of fixed order
+$j$ are bounded by $(d^2p)^j$, so its ordinary moments of fixed order
+are bounded as well. Call a configuration a matching if no two ones
+share a row or column. Conditional on $K_d=k$, positions are sampled
+without replacement. Each pair conflicts with probability $2/(d+1)$.
+Thus for any fixed nonnegative integer $a$,
+\[
+ \E[(1+K_d)^a\,\mathbf1_{\{\text{not a matching or }K_d\ge d\}}]
+ =O(1/n)
+\]
+by the union bound and $\mathbf1_{\{k\ge d\}}\le k/d$.
+On a matching with $k<d$, row and column permutations give
+$W_d=\operatorname{diag}(I_k,0)-pJ_d$. The columns span the first
+$k$ coordinate vectors and the all-ones vector, so $R_d=k+1$.
+Always $R_d\le K_d+1$. Consequently
+\[
+ r_n=1+n^2p+O(n^{-1}).
+\]
+
+Couple $H_n$ to the upper left block of $H_{n+1}$. Let $T$ be the
+number of new ones, independent of the old block. When $T=0$ and
+$K_n<n$, the new row and column of $W_{n+1}$ duplicate an old all-common
+row and column, so the rank is unchanged. If $T=1$, the old block is a
+matching with $K_n<n$, and the new one avoids all occupied rows and
+columns, the rank increases by one. Given $T=1$ the probability of
+failure of these conditions is $O(1/n)$, since at most $2K_n$ of the
+$2n+1$ positions conflict. The rank change is always between zero and
+two by bordering. Now $\Pr(K_n\ge n)=O(n^{-2})$ by the second moment,
+$\E T=(2n+1)p$ and $\E T(T-1)=O(n^{-2})$. It follows that
+\[
+ r_{n+1}-r_n=(2n+1)p+O(n^{-2}),\qquad
+ \frac{r_{n+1}}{n+1}-\frac{r_n}n
+ =\frac{n(r_{n+1}-r_n)-r_n}{n(n+1)}
+ =\frac{n^2p-1}{n^2}+O(n^{-3}).
+\]
+
+\paragraph{Positive eigenvalues.}
+We need $S_{n+1}-S_n=O(n^{-1})$ because the positive term in
+\eqref{eq:split} is itself of the same order as the proposed gap.
+For a matching with $0<k<d$, the permuted symmetric matrix has
+eigenvalue one with multiplicity $k-1$ and zero with multiplicity
+$d-k-1$, by taking vectors of sum zero on each block. On vectors constant
+on each block it acts by
+\[
+ \begin{pmatrix}1-pk&-p(d-k)\\-pk&-p(d-k)\end{pmatrix},
+ \qquad f_k(z)=z^2-(1-dp)z-p(d-k)
+\]
+with characteristic polynomial $f_k$. For large $n$, $dp<1/2$.
+The positive root lies in $(1-dp,1)$ since $f_k(1)=pk>0$.
+The negative root has modulus less than $dp$ by the sum of the roots.
+For distinct $k$ the polynomials differ by a nonzero constant.
+When $k=0$ the sole nonzero singular value is $dp$.
+Thus after taking absolute values the only shared positive singular
+value between different counts can be one. For two matchings with
+counts $k,l<d$, the number of positive matches with multiplicities is
+\[
+ (k-1)_+(l-1)_++\mathbf1_{\{k=l=0\}}+2\mathbf1_{\{k=l>0\}},
+ \qquad u_+=\max(u,0).
+\]
+In particular it is independent of $d$.
+
+Use the preceding coupling independently for both copies. Outside
+the exceptional old configurations above, and if both borders contain
+no ones, the positive match count is unchanged. In either dimension
+it is bounded by $(1+K_{n+1})(1+K'_{n+1})$, where the prime denotes
+the second copy. The expectation of this bound on the exceptional
+event is $O(1/n)$ by independence, the weighted estimate for old
+configurations, and
+$\E[(1+K_n+T)\mathbf1_{\{T>0\}}]\le(2+\E K_n)\E T$.
+This proves the required difference estimate and $S_n=O(1)$.
+Hence $S_{n+1}/(n+1)^2-S_n/n^2=O(n^{-3})$.
+Subtracting the two squares in \eqref{eq:split} now gives
+\eqref{eq:sparse}, since $r_d/d=O(1/n)$. This completes the proof
+of Theorem~\ref{thm:main}.
+
+\section{An explicit range in every dimension}
+
+For the Bernoulli law \eqref{eq:law} put $q=1-p$. For any real $a\ne0$,
+the rank-one matrix $aJ_n$ has Gram eigenvalues $n^2a^2,0,\ldots,0$.
+Thus \eqref{eq:order} gives
+\[
+ k(aJ_n,aJ_n)=2(n-1)^2+1,\qquad
+ c_n:=k(aJ_n,aJ_n)/n^2=2-4/n+3/n^2 .
+\]
+For example, setting $G=I_n$, $K=0$ in \eqref{eq:det} gives directly,
+with $b=na$,
+\[
+ P_{aJ_n,aJ_n}=t^{2(n-1)^2+1}(2b+t)(b+t)^{2(n-1)}(t^2-b^2)^{n-1}.
+\]
+With probability $q^{2n^2}$ all entries in both $A$ and $C$ equal
+$-\sqrt{p/q}$, so \eqref{eq:order} and \eqref{eq:degree} imply
+\begin{equation}\label{eq:Lbounds}
+ c_nq^{2n^2}\leq L_n(p)
+ \leq2-(2-c_n)q^{2n^2}.
+\end{equation}
+Since $(1-p)^r\geq1-rp$ for integer $r\geq0$, these bounds give
+\begin{align*}
+ L_n(p)&\leq c_n+2(4n-3)p,\\
+ L_{n+1}(p)&\geq c_{n+1}-2\bigl(2n^2+1\bigr)p.
+\end{align*}
+Consequently,
+\begin{equation}\label{eq:gap}
+ L_{n+1}(p)-L_n(p)\geq
+ \frac{4n^2-2n-3}{n^2(n+1)^2}-4(n^2+2n-1)p.
+\end{equation}
+For $n\geq2$ the numerator is positive, and the right side is positive
+exactly when $p<T_n$. Equation~\eqref{eq:asymptotic} now proves the
+strict inequality in Corollary~\ref{cor:two-three} for every sufficiently
+small positive $\varepsilon$. For the finite chain choose
+$0<p<\min_{2\leq n<N}T_n$ and then choose $\varepsilon$ below the
+finitely many corresponding positive thresholds.
+
+For Corollary~\ref{cor:two-three}, $c_2=3/4$ and $c_3=1$ give
+\[
+ L_2(1/256)\leq\frac{101}{128},\qquad
+ L_3(1/256)\geq\frac{119}{128},\qquad
+ L_3(1/256)-L_2(1/256)\geq\frac9{64}>0.
+\]
+Equivalently, the permissible range from \eqref{eq:threshold} is
+$0<p<1/112$, which contains $1/256$.
+
+\section{Coverage and formal statements}
+
+Questions~1.1 and~1.2 of \cite{CDY} concern Wigner and non-Hermitian
+matrices. Assiotis gives counterexamples for those models in
+\cite[Theorems~1.1 and~1.2]{Assiotis}. The present argument does not
+decide convergence of the covariance energies as $n\to\infty$ for a
+fixed entry law, or the rectangular variant mentioned after Question~1.3.
+
+The pinned
+\href{https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceLogEnergyRefutation.lean}{Lean refutation source}
+contains the declaration \nolinkurl{SampleCovarianceLogEnergyRefutation.result},
+which proves the negation of the universal conjunction of consecutive
+nonincrease and convergence in Question~1.3. Its construction uses
+$p=1/256$ and an increase from dimension two to three.
+The companion
+\href{https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceBernoulliOrders.lean}{order source}
+contains \nolinkurl{Events.L_gap}, which proves $L_2(1/256)<L_3(1/256)$;
+\href{https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceSpectralAndSmooth.lean}{the spectral and Gaussian source}
+contains \nolinkurl{Smooth.smoothLaw_EntryLaw} for the normalized
+entry law and \nolinkurl{Gaussian.gaussian_mv_log_coeff_lower} for
+logarithmic integrability and a coefficient lower bound for a fixed
+Gaussian polynomial.
+
+The general atom formula, sparse asymptotic, explicit probability
+range and finite chains have written proofs here. The accompanying
+\texttt{verify.py} checks rational bounds, specialized determinant
+products and matching characteristic polynomials in finite ranges.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{CDY}
+D.~Chafa\"i, B.~Dadoun and P.~Youssef,
+\emph{Monotonicity of the logarithmic energy for random matrices},
+Random Matrices: Theory and Applications \textbf{13} (2024), no.~2, 2450008.
+\href{https://doi.org/10.1142/S20103263\empty24500084}{Publisher DOI}.
+The posing version is \href{https://arxiv.org/abs/2212.06090v2}{arXiv:2212.06090v2},
+Question~1.3, p.~4.
+
+\bibitem{Assiotis}
+T.~Assiotis, \emph{On non-monotonicity of logarithmic energy for random matrices},
+\href{https://arxiv.org/abs/2607.24170v2}{arXiv:2607.24170v2} (2026),
+Theorems~1.1 and~1.2 and Section~1.2.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

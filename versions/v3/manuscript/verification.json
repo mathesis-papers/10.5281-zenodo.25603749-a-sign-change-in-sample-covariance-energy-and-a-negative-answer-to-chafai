@@ -1,0 +1,18 @@
+{
+  "matching_cases": 231,
+  "arithmetic": "exact integer and rational arithmetic",
+  "centered_unit_variance_two_point_law": true,
+  "coefficient_upper_n2": "101/128",
+  "coefficient_lower_n3": "119/128",
+  "coefficient_gap_lower": "9/64",
+  "permissible_probability_n2": "0 < p < 1/112",
+  "symbolic_determinant_dimensions": [
+    1,
+    12
+  ],
+  "rational_adjacent_gap_dimensions": [
+    2,
+    100
+  ],
+  "coverage": "The finite checks verify specialized determinant identities and rational bounds, and characteristic polynomials for all matching counts below d for d=2 through 12 and p=1/(j d\u00b2), j=1,2,3. The all-dimension statements and logarithmic asymptotics have written proofs in note.tex."
+}

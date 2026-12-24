@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 98157,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "7d4f5ecfdda4ef910d2f457fcb651101a43e569304b6ca49e2f23ea5eac39adb",
+      "sha256": "7d4f5ecfdda4ef910d2f457fcb651101a43e569304b6ca49e2f23ea5eac39adb"
+    },
+    "source": {
+      "bytes": 13345,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4b21f456b2f3d74f95ee28b98afa31c71b46b98f533bb5b3f5b57e70f2c76f96",
+      "sha256": "4b21f456b2f3d74f95ee28b98afa31c71b46b98f533bb5b3f5b57e70f2c76f96"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending Assiotis’s clustering argument (2026, Theorem 1.2) to Gram spectra, we answer Chafaï, Dadoun and Youssef’s Question 1.3 (page 4, arXiv:2212.06090v2) negatively by constructing smooth entry laws for which sample-covariance logarithmic energy increases. For independent circular Gaussian smoothing of any finitely supported, centered, unit-variance complex entry law, the coefficient of the logarithmic divergence is the sum of the squared masses of the unperturbed mean spectrum, counting the squared mass at zero twice. For standardized Bernoulli entries of parameter p, the difference of these coefficients in dimensions n+1 and n is 4(1−n²p)/n² + O(n⁻³) when n²p stays bounded. A single smooth law can give strict increases from dimension two through any prescribed finite dimension.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 3,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/0290b2367e7d9a69d8e7f7ef98aa6a0b0aa3d6a0/D5/S3/Analytic/Probability/SampleCovarianceLogEnergyRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 98157,
+      "sha256": "7d4f5ecfdda4ef910d2f457fcb651101a43e569304b6ca49e2f23ea5eac39adb",
+      "url": "/api/v1/collected-papers/chafai-dadoun-youssef-sample-covariance-log-energy/files/pdf?version=3"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T14:15:47.703954654Z",
+    "record": "chafai-dadoun-youssef-sample-covariance-log-energy",
+    "repository_name": "10.5281-zenodo.25603749-a-sign-change-in-sample-covariance-energy-and-a-negative-answer-to-chafai",
+    "source": {
+      "bytes": 13345,
+      "sha256": "4b21f456b2f3d74f95ee28b98afa31c71b46b98f533bb5b3f5b57e70f2c76f96",
+      "url": "/api/v1/collected-papers/chafai-dadoun-youssef-sample-covariance-log-energy/files/source?version=3"
+    },
+    "title": "A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T14:15:47.703954654Z",
+        "revision": "3",
+        "version": 3,
+        "version_label": null
+      }
+    ],
+    "work": "chafai-dadoun-youssef-sample-covariance-log-energy"
+  }
+}
