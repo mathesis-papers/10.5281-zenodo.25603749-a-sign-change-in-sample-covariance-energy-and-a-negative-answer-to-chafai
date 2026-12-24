@@ -5,13 +5,15 @@
 Extending Assiotis’s clustering argument (2026, Theorem 1.2) to Gram spectra, we answer Chafaï, Dadoun and Youssef’s Question 1.3 (page 4, arXiv:2212.06090v2) negatively by constructing smooth entry laws for which sample-covariance logarithmic energy increases. For independent circular Gaussian smoothing of any finitely supported, centered, unit-variance complex entry law, the coefficient of the logarithmic divergence is the sum of the squared masses of the unperturbed mean spectrum, counting the squared mass at zero twice. For standardized Bernoulli entries of parameter p, the difference of these coefficients in dimensions n+1 and n is 4(1−n²p)/n² + O(n⁻³) when n²p stays bounded. A single smooth law can give strict increases from dimension two through any prescribed finite dimension.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25603750](https://doi.org/10.5281/zenodo.25603750)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25603749](https://doi.org/10.5281/zenodo.25603749)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [chafai-dadoun-youssef-sample-covariance-log-energy](https://mathesis-omega-research.apps.chrono-ai.fun/papers/chafai-dadoun-youssef-sample-covariance-log-energy?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/chafai-dadoun-youssef-sample-covariance-log-energy?version=3
+Haobo Ma, Wenlin Zhang (2026). A sign change in sample-covariance energy and a negative answer to Chafaï, Dadoun and Youssef’s monotonicity question. Mathesis, version 3. https://doi.org/10.5281/zenodo.25603750
 
 ## Statement progress
 
